@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "https://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+
+        <property name="hibernate.connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <property name="hibernate.connection.url">
+            jdbc:mysql://localhost:3306/minedb?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC
+        </property>
+
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">888@Aaha</property>
+
+        <property name="hibernate.dialect">
+            org.hibernate.dialect.MySQL8Dialect
+        </property>
+
+        <property name="hibernate.show_sql">false</property>
+        <property name="hibernate.format_sql">false</property>
+
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <property name="hibernate.generate_statistics">false</property>
+
+        <!-- ✅ CORRECT ENTITY -->
+        <mapping class="com.demo.entity.MineSite"/>
+<mapping class="com.demo.entity.Equipment"/>
+<mapping class="com.demo.entity.Worker"/>
+<mapping class="com.demo.entity.ShiftLog"/>
+<mapping class="com.demo.entity.ProductionLog"/>
+<mapping class="com.demo.entity.EquipmentUsage"/>
+<mapping class="com.demo.entity.SafetyIncident"/>
+
+
+    </session-factory>
+</hibernate-configuration>
